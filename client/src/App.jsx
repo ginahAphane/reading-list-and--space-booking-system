@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import ProtectedRoute from "./components/ProtectedRoute";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
+import ReadingListPage from "./pages/ReadingListPage";
 import SpaceBookingPage from "./pages/SpaceBookingPage";
 
 function Home() {
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
+          <Route path="/reading-list" element={<ReadingListPage />} />
           <Route
             path="/book-space"
             element={
